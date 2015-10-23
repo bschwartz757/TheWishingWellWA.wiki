@@ -6,6 +6,6 @@ Photo Gallery (Meta Slider) - This photo gallery plugin is great because it incl
 
 Spam Manager (Akismet) - The Akismet plugin is included with every WordPress installation and protects against spam comments and phony form submissions. Once activated, it tirelessly goes to work preventing bots from crashing the site.
 
-SEO Manager (Yoast) - This plugin involves how search engines treat the website. It allows for such things as breadcrumbs, search engine optimization code and meta descriptions. 
-Social Media Link Plugin (WP to FB) - The purpose of this plugin will be to 
+SEO Manager (Yoast) - This plugin involves how search engines treat the website. It allows for such things as breadcrumbs, search engine optimization code and meta descriptions.
+
  
