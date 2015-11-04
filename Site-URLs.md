@@ -1,6 +1,6 @@
 [Staging Server](http://54.69.154.31/wp-admin/)
 
-[Client Staging Area](emilymillard.com/wishingwell/wordpress/)
+[Client Staging Area](http://emilymillard.com/wishingwell/wordpress/)
 
 [Emily's Staging Area](http://emilymillard.com/wishingwell/)
 
